@@ -37,7 +37,7 @@ More at [blogs.sakshamgt.com](https://blogs.sakshamgt.com).
 <!-- spotify:start -->
 <a href="https://open.spotify.com/track/7ezwQRnTv16UqaufzvWP3j"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/on-repeat-dark.svg">
-  <img src="assets/on-repeat-light.svg" width="600" alt="Top tracks of the last four weeks: Ambarsaria; Fortuner; Raja Aur Sipaahi; Sootam Paad; Ghoomar (From &quot;Padmaavat&quot;)">
+  <img src="assets/on-repeat-light.svg" width="600" alt="Top tracks of the last four weeks: Ambarsaria; Fortuner; Ghoomar (From &quot;Padmaavat&quot;); Hey Kharari; Raja Aur Sipaahi">
 </picture></a>
 <!-- spotify:end -->
 
