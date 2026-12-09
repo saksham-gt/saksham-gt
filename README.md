@@ -35,9 +35,9 @@ More at [blogs.sakshamgt.com](https://blogs.sakshamgt.com).
 ### <img src="assets/icon-music.svg" width="22" height="22" align="absmiddle" alt=""> On repeat
 
 <!-- spotify:start -->
-<a href="https://open.spotify.com/track/7ezwQRnTv16UqaufzvWP3j"><picture>
+<a href="https://open.spotify.com/track/7z4xu16cwjkLWYCq9wTcuM"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/on-repeat-dark.svg">
-  <img src="assets/on-repeat-light.svg" width="600" alt="Top tracks of the last four weeks: Ambarsaria; Fortuner; Case; Ghoomar (From &quot;Padmaavat&quot;); Sootam Paad">
+  <img src="assets/on-repeat-light.svg" width="600" alt="Top tracks of the last four weeks: Fortuner; Ambarsaria; Case; Ghoomar (From &quot;Padmaavat&quot;); Headliner">
 </picture></a>
 <!-- spotify:end -->
 
