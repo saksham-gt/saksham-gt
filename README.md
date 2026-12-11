@@ -37,7 +37,7 @@ More at [blogs.sakshamgt.com](https://blogs.sakshamgt.com).
 <!-- spotify:start -->
 <a href="https://open.spotify.com/track/7z4xu16cwjkLWYCq9wTcuM"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/on-repeat-dark.svg">
-  <img src="assets/on-repeat-light.svg" width="600" alt="Top tracks of the last four weeks: Fortuner; Ambarsaria; Case; Ghoomar (From &quot;Padmaavat&quot;); Headliner">
+  <img src="assets/on-repeat-light.svg" width="600" alt="Top tracks of the last four weeks: Fortuner; Case; Ambarsaria; Ghoomar (From &quot;Padmaavat&quot;); Headliner">
 </picture></a>
 <!-- spotify:end -->
 
