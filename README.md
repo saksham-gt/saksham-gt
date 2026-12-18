@@ -37,7 +37,7 @@ More at [blogs.sakshamgt.com](https://blogs.sakshamgt.com).
 <!-- spotify:start -->
 <a href="https://open.spotify.com/track/0TdWXMXyfTQ2qp5vvU9LID"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/on-repeat-dark.svg">
-  <img src="assets/on-repeat-light.svg" width="600" alt="Top tracks of the last four weeks: Case; Fortuner; Jagga Jatt; Ghoomar (From &quot;Padmaavat&quot;); Apna Apna Aasmaan">
+  <img src="assets/on-repeat-light.svg" width="600" alt="Top tracks of the last four weeks: Case; Fortuner; Jagga Jatt; Fillet Mignion; Apna Apna Aasmaan">
 </picture></a>
 <!-- spotify:end -->
 
